@@ -1,0 +1,107 @@
+/* PAGE BACKGROUND */
+
+.search-container {
+  background-color: #F5EBDD;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+
+/* PAGE TITLE */
+
+.search-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #4B3621;
+}
+
+
+/* CATEGORY DROPDOWN */
+
+.category-select {
+  padding: 10px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #C19A6B;
+  font-size: 15px;
+  background-color: #FFF8F0;
+  color: #4B3621;
+}
+
+
+/* SEARCH BUTTON */
+
+.search-btn {
+  width: 260px;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #C19A6B;
+  color: #4B3621;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-btn:hover {
+  background-color: #A67C52;
+}
+
+
+/* ITEM CARD */
+
+.item-card {
+  width: 320px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #FFF8F0;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+}
+
+
+/* ITEM NAME */
+
+.item-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4B3621;
+  margin-bottom: 6px;
+}
+
+
+/* ITEM COLOR */
+
+.item-color {
+  color: #5C4033;
+  margin-bottom: 10px;
+}
+
+
+/* CLAIM BUTTON */
+
+.claim-btn {
+  padding: 8px 16px;
+  border: none;
+  background-color: #C19A6B;
+  color: #4B3621;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.claim-btn:hover {
+  background-color: #A67C52;
+}
+
+
+/* NO ITEMS MESSAGE */
+
+.no-items {
+  margin-top: 25px;
+  color: #5C4033;
+  font-size: 16px;
+}

@@ -1,0 +1,64 @@
+/* Full page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #F5EBDD; /* soft beige */
+}
+
+/* Center container */
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: #FFF8F0; /* light beige card */
+  padding: 40px 35px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Headings */
+.card h2 {
+  margin-bottom: 25px;
+  color: #4B3621; /* dark brown */
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #C19A6B; /* beige-brown border */
+  outline: none;
+  font-size: 14px;
+}
+
+/* Button */
+.card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #5C4033; /* dark brown */
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #A67C52; /* medium brown hover */
+}
+
+/* Text below button */
+.card p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #6E4B3A; /* muted brown */
+}
